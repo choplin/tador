@@ -1,4 +1,4 @@
 [devshell]
 name = "llm-wiki"
 
-packages = ["bats", "lefthook"]
+packages = ["bats", "cargo", "clippy", "lefthook", "rustc", "rustfmt"]

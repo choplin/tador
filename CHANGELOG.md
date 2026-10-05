@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- A Rust `llm-wiki` CLI with UUIDv7-managed Markdown notes, direct search,
+  note display, ID-based link traversal, notebook diagnostics, stable JSON
+  output, and an Urushi full-screen browser.
+- No-init notebook creation and fresh per-command catalog scans that reflect
+  direct external Markdown edits.
+
+### Changed
+
+- The next-generation command surface and human UI no longer depend on `zk`,
+  `jq`, or `fzf`; existing Agent Skills remain on the 0.1 workflow until their
+  separate migration slice.
+
 ## [0.1.0] - 2026-08-06
 
 ### Added

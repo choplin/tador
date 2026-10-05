@@ -1,4 +1,6 @@
 pre-push:
   jobs:
+    - name: check Rust CLI
+      run: cargo fmt --all -- --check && cargo test --locked --all-features && cargo clippy --locked --all-targets --all-features -- -D warnings
     - name: validate skills
       run: ./scripts/validate-skills.sh

@@ -1,0 +1,49 @@
+name: Validate Rust CLI
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/rust.yml"
+      - "Cargo.lock"
+      - "Cargo.toml"
+      - "src/**"
+      - "tests/**"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/rust.yml"
+      - "Cargo.lock"
+      - "Cargo.toml"
+      - "src/**"
+      - "tests/**"
+
+permissions:
+  contents: read
+
+jobs:
+  rust:
+    name: Rust (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install Rust 1.90
+        run: rustup toolchain install 1.90.0 --profile minimal --component clippy,rustfmt
+
+      - name: Check formatting
+        run: cargo +1.90.0 fmt --all -- --check
+
+      - name: Test Rust CLI
+        run: cargo +1.90.0 test --locked --all-features
+
+      - name: Lint Rust CLI
+        run: cargo +1.90.0 clippy --locked --all-targets --all-features -- -D warnings
+
+      - name: Build release binary
+        run: cargo +1.90.0 build --locked --release
