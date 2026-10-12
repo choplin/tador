@@ -1,10 +1,10 @@
 [package]
-name = "llm-wiki"
+name = "tador"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.90"
 license = "MIT"
-repository = "https://github.com/choplin/llm-wiki"
+repository = "https://github.com/choplin/tador"
 description = "A local, Markdown-first knowledge base for humans and coding agents"
 
 [dependencies]

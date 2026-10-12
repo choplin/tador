@@ -53,8 +53,8 @@ snapshot_deployment() {
   for relative in \
     .zk/config.toml \
     .zk/templates/default.md \
-    .zk/completions/llm-wiki.bash \
-    .zk/completions/llm-wiki.zsh \
+    .zk/completions/tador.bash \
+    .zk/completions/tador.zsh \
     .zk/browse.sh \
     .zk/editor.sh \
     .zk/settings.sh \
@@ -78,7 +78,7 @@ create_archive_probe() {
 run_without_fzf() {
   local command=$1
   PATH="$EMPTY_PATH" ZK_NOTEBOOK_DIR="$NOTEBOOK" \
-    "$BASH_PATH" "$REPO_ROOT/skills/llm-wiki-init/scripts/$command.sh" probe
+    "$BASH_PATH" "$REPO_ROOT/skills/tador-init/scripts/$command.sh" probe
 }
 
 setup_fixture() {
@@ -89,12 +89,12 @@ setup_fixture() {
   done
 
   REPO_ROOT="$(cd "$BATS_TEST_DIRNAME/.." && pwd)"
-  fixture_parent="${LLM_WIKI_TEST_TMPDIR:-${TMPDIR:-/tmp}}"
-  FIXTURE_ROOT="$(mktemp -d "$fixture_parent/llm-wiki-verbs.XXXXXX")"
-  SCOPE=llm-wiki-demo
+  fixture_parent="${TADOR_TEST_TMPDIR:-${TMPDIR:-/tmp}}"
+  FIXTURE_ROOT="$(mktemp -d "$fixture_parent/tador-verbs.XXXXXX")"
+  SCOPE=tador-demo
   DATA_HOME="$FIXTURE_ROOT/data"
   CONFIG_HOME="$FIXTURE_ROOT/config"
-  NOTEBOOK="$DATA_HOME/llm-wiki"
+  NOTEBOOK="$DATA_HOME/tador"
   DEMO_REPOSITORY="$FIXTURE_ROOT/worktree/$SCOPE"
   GLOBAL_CONFIG="$CONFIG_HOME/zk/config.toml"
   DEPLOYMENT_BEFORE="$FIXTURE_ROOT/deployment.before"

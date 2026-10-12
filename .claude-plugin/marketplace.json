@@ -1,13 +1,13 @@
 {
-  "name": "llm-wiki",
+  "name": "tador",
   "owner": {
     "name": "Akihiro Okuno",
     "url": "https://github.com/choplin"
   },
-  "description": "Install llm-wiki as a Claude Code plugin.",
+  "description": "Install Tador as a Claude Code plugin.",
   "plugins": [
     {
-      "name": "llm-wiki",
+      "name": "tador",
       "source": "./",
       "description": "Build and maintain a local plain-Markdown knowledge base with zk."
     }

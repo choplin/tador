@@ -1,18 +1,18 @@
 ---
-title: "llm-wiki Note Model — Scope + Distill"
+title: "Tador Note Model — Scope + Distill"
 date: 2026-07-21
 type: decision
 status: accepted
 tags:
-  - llm-wiki
+  - tador
   - knowledge-base
   - note-model
 ---
 
-# llm-wiki Note Model — Scope + Distill
+# Tador Note Model — Scope + Distill
 
-Decision record for the note model the `llm-wiki` skill family embodies. The
-model itself is stated operationally across the skills (`llm-wiki-base` owns it;
+Decision record for the note model the `tador` skill family embodies. The
+model itself is stated operationally across the skills (`tador-base` owns it;
 `-capture` / `-retrieve` / `-distill` / `-overview` apply it). This document is
 the durable **why** — the reasoning that shaped it — so the rationale does not
 live only in a tracker.
@@ -23,7 +23,7 @@ Why it was dropped is recorded below.
 
 ## The model in one line
 
-> An llm-wiki note is fixed by **one reserved axis — Scope — and nothing
+> A Tador note is fixed by **one reserved axis — Scope — and nothing
 > else**; what keeps the KB high-signal is **distill, a first-class process**
 > that continuously reworks notes and leaves its footprint in frontmatter.
 > **Sources** preserve the evidence needed to verify that work, but remain
@@ -290,10 +290,10 @@ Grounded in verified zk behavior (0.15.5):
   `tags` verb aggregates from `zk list` instead.
 - `ignore` (config) removes files from the index entirely — not opt-in-able,
   and it would break inbound links. Rejected for archive; reach verbs bake
-  `-x '_archived'` as the default and `LLM_WIKI_INCLUDE_ARCHIVED=1` opts back
+  `-x '_archived'` as the default and `TADOR_INCLUDE_ARCHIVED=1` opts back
   in.
 
-**Boundary — no external completion tracking.** llm-wiki does *not* observe
+**Boundary — no external completion tracking.** tador does *not* observe
 "the project/branch finished." It holds only the locator (Scope); an external
 actor that knows a concern is done drives closure. This is "reach, not surface
 / pulled, never push": **durable-vs-bounded is a Scope fact (which concern),
@@ -357,11 +357,11 @@ Each of these was considered as a reserved element and rejected:
   `**/_*.md`. Verified on zk 0.15.5.)
 - **`_archived/` (retired notes — excluded by default, reachable on request).**
   Stays in the index (links keep resolving); excluded from reach by the verbs'
-  `-x '_archived'` default; opted in with `LLM_WIKI_INCLUDE_ARCHIVED=1`.
+  `-x '_archived'` default; opted in with `TADOR_INCLUDE_ARCHIVED=1`.
 
 ## Self-contained without any tracker
 
-llm-wiki must stand on its own. The structural truth is only **the directory tree
+Tador must stand on its own. The structural truth is only **the directory tree
 + zk's computed index** — no external tracker is required:
 
 ```sh
@@ -373,8 +373,8 @@ zk -W "$wiki" tags        # the live keyword index (JSONL)
 
 | Skill | Role under this model |
 |---|---|
-| `llm-wiki-base` | Owns the model, notebook setup, the reach command surface, the gap log. |
-| `llm-wiki-capture` | Drops a note into the current concern — **no classification, no maturity state** (dev scope from git; a non-dev concern is proposed by the agent and confirmed with the user). |
-| `llm-wiki-retrieve` | Pull-only reach: cheap scan → expand → traverse. Archived notes excluded unless opted in. |
-| `llm-wiki-distill` | Runs the primitives (consolidate / refresh / split), archives retired notes, drives close-concern. |
-| `llm-wiki-overview` | Synthesizes a bird's-eye view from the graph/tags; optionally persists a curated `_*.md` hub. |
+| `tador-base` | Owns the model, notebook setup, the reach command surface, the gap log. |
+| `tador-capture` | Drops a note into the current concern — **no classification, no maturity state** (dev scope from git; a non-dev concern is proposed by the agent and confirmed with the user). |
+| `tador-retrieve` | Pull-only reach: cheap scan → expand → traverse. Archived notes excluded unless opted in. |
+| `tador-distill` | Runs the primitives (consolidate / refresh / split), archives retired notes, drives close-concern. |
+| `tador-overview` | Synthesizes a bird's-eye view from the graph/tags; optionally persists a curated `_*.md` hub. |

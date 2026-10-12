@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Tador Initialize",
+    "short_description": "Initialize or refresh the local Tador notebook",
+    "default_prompt": "Use $tador-init to initialize or refresh my Tador notebook."
+  }
+}

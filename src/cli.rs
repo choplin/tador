@@ -18,7 +18,7 @@ use crate::terminal_text::safe;
 use crate::{Notebook, ui};
 
 #[derive(Debug, Parser)]
-#[command(name = "llm-wiki", version, about)]
+#[command(name = "tador", version, about)]
 pub struct Cli {
     /// Notebook root. Defaults to the XDG data directory.
     #[arg(long, global = true)]
@@ -142,11 +142,11 @@ fn resolve_notebook_values(
         return Ok(path);
     }
     if let Some(data_home) = data_home.filter(|value| !value.is_empty()) {
-        return Ok(PathBuf::from(data_home).join("llm-wiki"));
+        return Ok(PathBuf::from(data_home).join("tador"));
     }
     home.filter(|value| !value.is_empty())
         .map(PathBuf::from)
-        .map(|home| home.join(".local/share/llm-wiki"))
+        .map(|home| home.join(".local/share/tador"))
         .ok_or(CliError::MissingHome)
 }
 
@@ -314,7 +314,7 @@ mod tests {
                 Some(OsString::from("/home/example")),
             )
             .unwrap(),
-            PathBuf::from("/home/example/.local/share/llm-wiki")
+            PathBuf::from("/home/example/.local/share/tador")
         );
     }
 }

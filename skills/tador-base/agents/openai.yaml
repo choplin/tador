@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Tador Core Model",
+    "short_description": "Apply the shared Tador knowledge model and mechanics",
+    "default_prompt": "Use $tador-base to apply the shared tador knowledge model and mechanics."
+  }
+}

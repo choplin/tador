@@ -2,7 +2,7 @@
 
 ## Urushi
 
-llm-wiki uses the `urushi`, `urushi-cli`, and `urushi-tui-app` crates.
+Tador uses the `urushi`, `urushi-cli`, and `urushi-tui-app` crates.
 
 Copyright (c) 2026 Urushi contributors
 

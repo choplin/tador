@@ -1,7 +1,0 @@
-{
-  "interface": {
-    "display_name": "llm-wiki Overview",
-    "short_description": "Synthesize a topic from llm-wiki's linked notes",
-    "default_prompt": "Use $llm-wiki-overview to synthesize this topic from the wiki."
-  }
-}

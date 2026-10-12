@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Tador Capture",
+    "short_description": "Capture a reusable finding or decision in Tador",
+    "default_prompt": "Use $tador-capture to capture this reusable finding or decision in the wiki."
+  }
+}

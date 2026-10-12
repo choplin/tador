@@ -1,7 +1,0 @@
-{
-  "interface": {
-    "display_name": "llm-wiki Capture",
-    "short_description": "Capture a reusable finding or decision in llm-wiki",
-    "default_prompt": "Use $llm-wiki-capture to capture this reusable finding or decision in the wiki."
-  }
-}

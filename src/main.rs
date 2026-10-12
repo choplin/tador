@@ -1,7 +1,7 @@
 use std::process::ExitCode;
 
 use clap::Parser;
-use llm_wiki::cli::{Cli, run};
+use tador::cli::{Cli, run};
 
 fn main() -> ExitCode {
     match run(Cli::parse()) {

@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Tador Retrieve",
+    "short_description": "Find and expand relevant Tador notes on demand",
+    "default_prompt": "Use $tador-retrieve to find what the wiki knows about this topic."
+  }
+}

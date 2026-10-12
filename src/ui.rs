@@ -102,7 +102,7 @@ impl Application for Browser {
             .bold();
         let muted = TextStyle::new().foreground(Color::BRIGHT_BLACK);
         let mut rows = vec![
-            View::text("llm-wiki", accent.clone()),
+            View::text("tador", accent.clone()),
             View::text(safe(&format!("Search: {}▏", model.query)), TextStyle::new()),
             View::text(
                 format!(

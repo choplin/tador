@@ -1,0 +1,4 @@
+# Global zk configuration installed by tador-init.
+# This makes the Tador notebook available from any working directory.
+[notebook]
+dir = "__TADOR_DIR__"

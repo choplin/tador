@@ -1,7 +1,0 @@
-{
-  "interface": {
-    "display_name": "llm-wiki Initialize",
-    "short_description": "Initialize or refresh the local llm-wiki notebook",
-    "default_prompt": "Use $llm-wiki-init to initialize or refresh my llm-wiki notebook."
-  }
-}

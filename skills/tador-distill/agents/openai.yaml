@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Tador Distill",
+    "short_description": "Consolidate, refresh, split, or archive Tador notes",
+    "default_prompt": "Use $tador-distill to distill the relevant part of the wiki."
+  }
+}

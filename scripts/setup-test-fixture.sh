@@ -9,10 +9,10 @@ fi
 
 fixture_root=$1
 repository_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-scope=llm-wiki-demo
+scope=tador-demo
 data_home="$fixture_root/data"
 config_home="$fixture_root/config"
-notebook="$data_home/llm-wiki"
+notebook="$data_home/tador"
 demo_repository="$fixture_root/worktree/$scope"
 
 mkdir -p "$data_home" "$config_home" "$demo_repository"
@@ -22,7 +22,7 @@ fi
 
 XDG_DATA_HOME="$data_home" \
 XDG_CONFIG_HOME="$config_home" \
-  bash "$repository_root/skills/llm-wiki-init/scripts/setup.sh" >/dev/null
+  bash "$repository_root/skills/tador-init/scripts/setup.sh" >/dev/null
 
 mkdir -p "$notebook/$scope"
 cp "$repository_root/docs/media/source/fixtures/"*.md "$notebook/$scope/"

@@ -1,7 +1,0 @@
-{
-  "interface": {
-    "display_name": "llm-wiki Core Model",
-    "short_description": "Apply the shared llm-wiki knowledge model and mechanics",
-    "default_prompt": "Use $llm-wiki-base to apply the shared llm-wiki knowledge model and mechanics."
-  }
-}

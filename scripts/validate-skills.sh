@@ -19,17 +19,17 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$repo_root"
 
 operation_skill_files=(
-  skills/llm-wiki-base/SKILL.md
-  skills/llm-wiki-capture/SKILL.md
-  skills/llm-wiki-distill/SKILL.md
-  skills/llm-wiki-overview/SKILL.md
-  skills/llm-wiki-retrieve/SKILL.md
+  skills/tador-base/SKILL.md
+  skills/tador-capture/SKILL.md
+  skills/tador-distill/SKILL.md
+  skills/tador-overview/SKILL.md
+  skills/tador-retrieve/SKILL.md
 )
-implicit_setup_pattern='(bash|sh) .*scripts/setup\.sh|Every llm-wiki skill runs that setup first|run its Setup|Setup resolves|Setup \+ scope'
+implicit_setup_pattern='(bash|sh) .*scripts/setup\.sh|Every tador skill runs that setup first|run its Setup|Setup resolves|Setup \+ scope'
 if implicit_setup_hits="$(grep -En "$implicit_setup_pattern" "${operation_skill_files[@]}")"; then
   printf '%s\n' "$implicit_setup_hits" >&2
   printf '%s\n' \
-    'error: llm-wiki operation skills must not run setup implicitly' >&2
+    'error: tador operation skills must not run setup implicitly' >&2
   exit 1
 fi
 

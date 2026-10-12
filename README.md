@@ -1,10 +1,10 @@
-# llm-wiki
+# Tador
 
-llm-wiki is a local, Markdown-first knowledge base for coding agents and the
+Tador is a local, Markdown-first knowledge base for coding agents and the
 people working with them. Markdown files are the source of truth; the Rust CLI
 derives its search and link catalog directly from disk on every command.
 
-This branch contains the first working slice of the independent llm-wiki
+This branch contains the first working slice of the independent Tador
 engine. It does not invoke or require `zk`, `jq`, or `fzf`. Human output and the
 full-screen browser are built with [Urushi](https://github.com/choplin/urushi),
 while `--json` provides the deterministic channel intended for Agent Skills.
@@ -37,7 +37,7 @@ No initialization command is required. A read against a missing notebook is an
 empty result, and the first write creates the notebook and Scope directories.
 
 ```bash
-llm-wiki --notebook /tmp/my-wiki create \
+tador --notebook /tmp/my-wiki create \
   --title "Stable note identity" \
   --scope global \
   --tag architecture \
@@ -46,24 +46,24 @@ llm-wiki --notebook /tmp/my-wiki create \
 ```
 
 When `--notebook` is omitted, the path is
-`${XDG_DATA_HOME:-$HOME/.local/share}/llm-wiki`.
+`${XDG_DATA_HOME:-$HOME/.local/share}/tador`.
 
 ## Working command slice
 
 ```text
-llm-wiki create --title <title> [--scope <scope>] [--body <body>]
+tador create --title <title> [--scope <scope>] [--body <body>]
                 [--tag <tag>]... [--source <source>]...
-llm-wiki search <query>
-llm-wiki show <uuid-or-relative-path>
-llm-wiki links <uuid>
-llm-wiki doctor
-llm-wiki ui [query]
+tador search <query>
+tador show <uuid-or-relative-path>
+tador links <uuid>
+tador doctor
+tador ui [query]
 ```
 
 Add `--json` to any non-interactive command for structured output:
 
 ```bash
-llm-wiki --notebook /tmp/my-wiki --json search identity
+tador --notebook /tmp/my-wiki --json search identity
 ```
 
 `doctor` checks malformed frontmatter, duplicate IDs, non-ID links, and broken
@@ -138,18 +138,18 @@ optional for its legacy `walk` and `browse` aliases.
 Install the Skills for your agent with the portable installer. For example:
 
 ```bash
-npx skills add choplin/llm-wiki --skill '*' -a codex -g -y
+npx skills add choplin/tador --skill '*' -a codex -g -y
 ```
 
 For Claude Code, replace `codex` with `claude-code`, or install the bundled
 plugin:
 
 ```text
-/plugin marketplace add choplin/llm-wiki
-/plugin install llm-wiki@llm-wiki
+/plugin marketplace add choplin/tador
+/plugin install tador@tador
 ```
 
-Then ask the agent to “Initialize llm-wiki.” The legacy initializer installs
+Then ask the agent to “Initialize Tador.” The legacy initializer installs
 its zk template and aliases under the XDG data directory without creating a
 note. The detailed operation contracts remain in [`skills/`](skills/).
 
@@ -159,5 +159,5 @@ personal data will be converted once with an ad hoc, non-product migration.
 
 ## License
 
-llm-wiki is MIT licensed. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+Tador is MIT licensed. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 for notices covering Urushi dependencies.

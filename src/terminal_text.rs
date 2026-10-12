@@ -1,6 +1,6 @@
 /// Converts externally editable text into Urushi-safe plain text.
 ///
-/// Urushi deliberately rejects terminal control characters. llm-wiki keeps
+/// Urushi deliberately rejects terminal control characters. tador keeps
 /// that invariant at its presentation boundary while making rejected bytes
 /// visible instead of panicking on externally edited Markdown or filenames.
 pub(crate) fn safe(input: &str) -> String {

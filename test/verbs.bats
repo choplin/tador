@@ -4,7 +4,7 @@ bats_require_minimum_version 1.12.0
 load 'test_helper/common'
 
 setup_file() {
-  unset LLM_WIKI_INCLUDE_ARCHIVED
+  unset TADOR_INCLUDE_ARCHIVED
   setup_fixture
 }
 
@@ -13,12 +13,12 @@ teardown_file() {
 }
 
 setup() {
-  unset LLM_WIKI_INCLUDE_ARCHIVED
+  unset TADOR_INCLUDE_ARCHIVED
 }
 
 @test "setup is idempotent and preserves an existing global config" {
   run env XDG_DATA_HOME="$DATA_HOME" XDG_CONFIG_HOME="$CONFIG_HOME" \
-    bash "$REPO_ROOT/skills/llm-wiki-init/scripts/setup.sh"
+    bash "$REPO_ROOT/skills/tador-init/scripts/setup.sh"
   assert_success 'second setup'
 
   snapshot_deployment "$FIXTURE_ROOT/deployment.after"
@@ -107,7 +107,7 @@ setup() {
   assert_success 'default archive scan'
   [[ -z $output ]] || fail_test 'default scan included an archived note'
 
-  run run_in_demo env LLM_WIKI_INCLUDE_ARCHIVED=1 \
+  run run_in_demo env TADOR_INCLUDE_ARCHIVED=1 \
     zk scan -m 'Archive probe'
   assert_success 'archive opt-in scan'
   printf '%s\n' "$output" | jq -e \
@@ -119,15 +119,15 @@ setup() {
   local script
   for script in \
     "$REPO_ROOT"/scripts/*.sh \
-    "$REPO_ROOT"/skills/llm-wiki-init/scripts/*.sh; do
+    "$REPO_ROOT"/skills/tador-init/scripts/*.sh; do
     run bash -n "$script"
     assert_success "bash syntax: ${script#"$REPO_ROOT/"}"
   done
 
-  run bash -n "$REPO_ROOT/skills/llm-wiki-init/assets/llm-wiki.bash"
+  run bash -n "$REPO_ROOT/skills/tador-init/assets/tador.bash"
   assert_success 'bash completion syntax'
   if command -v zsh >/dev/null 2>&1; then
-    run zsh -n "$REPO_ROOT/skills/llm-wiki-init/assets/llm-wiki.zsh"
+    run zsh -n "$REPO_ROOT/skills/tador-init/assets/tador.zsh"
     assert_success 'zsh completion syntax'
   fi
 }
@@ -140,7 +140,7 @@ setup() {
     compinit -D
     source "$1"
     [[ ${_comps[zk]} == _zk ]]
-  ' zsh "$REPO_ROOT/skills/llm-wiki-init/assets/llm-wiki.zsh"
+  ' zsh "$REPO_ROOT/skills/tador-init/assets/tador.zsh"
   assert_success 'zsh completion registration'
 }
 

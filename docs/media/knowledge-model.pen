@@ -1,5 +1,5 @@
 {
-  "version": "2.17",
+  "version": "2.18",
   "children": [
     {
       "type": "frame",
@@ -46,7 +46,7 @@
               "fill": "$ink-secondary",
               "textGrowth": "fixed-width",
               "width": "fill_container",
-              "content": "llm-wiki stays understandable by keeping structure, connection, classification, and maintenance separate.",
+              "content": "Tador stays understandable by keeping structure, connection, classification, and maintenance separate.",
               "lineHeight": 1.35,
               "fontFamily": "$font-sans",
               "fontSize": 18,
@@ -1213,7 +1213,7 @@
               "id": "T8CTA",
               "name": "Eyebrow",
               "fill": "$accent",
-              "content": "LLM-WIKI KNOWLEDGE MODEL",
+              "content": "TADOR KNOWLEDGE MODEL",
               "fontFamily": "$font-mono",
               "fontSize": 12,
               "fontWeight": "650",
@@ -2490,7 +2490,7 @@
                       "id": "Hvssa",
                       "name": "OPERATIONS role",
                       "fill": "$ink-secondary",
-                      "content": "What llm-wiki does",
+                      "content": "What Tador does",
                       "fontFamily": "$font-sans",
                       "fontSize": 13,
                       "fontWeight": "450"
@@ -3316,7 +3316,7 @@
               "id": "yFYSj",
               "name": "Subtitle",
               "fill": "$ink-secondary",
-              "content": "How you invoke llm-wiki is separate from how knowledge is represented.",
+              "content": "How you invoke Tador is separate from how knowledge is represented.",
               "fontFamily": "$font-sans",
               "fontSize": 16,
               "fontWeight": "450"
@@ -3693,7 +3693,7 @@
               "id": "DfpNA",
               "name": "Subtitle",
               "fill": "$ink-secondary",
-              "content": "llm-wiki connects a natural-language workflow to a local Markdown notebook you still own and inspect.",
+              "content": "Tador connects a natural-language workflow to a local Markdown notebook you still own and inspect.",
               "fontFamily": "$font-sans",
               "fontSize": 15,
               "fontWeight": "normal"
@@ -3787,7 +3787,8 @@
                   "fill": "$accent",
                   "content": "⇄",
                   "fontFamily": "$font-sans",
-                  "fontSize": 38
+                  "fontSize": 38,
+                  "fontWeight": "normal"
                 }
               ]
             },
@@ -3996,14 +3997,15 @@
                   "fill": "$accent",
                   "content": "⇄",
                   "fontFamily": "$font-sans",
-                  "fontSize": 35
+                  "fontSize": 35,
+                  "fontWeight": "normal"
                 }
               ]
             },
             {
               "type": "frame",
               "id": "bK2ah",
-              "name": "llm-wiki notebook",
+              "name": "Tador notebook",
               "width": 250,
               "height": 292,
               "fill": "#F8F5EE",
@@ -4019,7 +4021,7 @@
                   "id": "xFazi",
                   "name": "Notebook label",
                   "fill": "#76552C",
-                  "content": "LLM-WIKI",
+                  "content": "TADOR",
                   "fontFamily": "$font-mono",
                   "fontSize": 12,
                   "fontWeight": "700",
@@ -4329,7 +4331,7 @@
                         {
                           "type": "frame",
                           "id": "RpUoS",
-                          "name": "llm-wiki step",
+                          "name": "Tador step",
                           "width": 190,
                           "height": 96,
                           "fill": "$surface",
@@ -4341,7 +4343,7 @@
                             {
                               "type": "text",
                               "id": "p1qMs",
-                              "name": "llm-wiki title",
+                              "name": "Tador title",
                               "fill": "$ink",
                               "content": "Agent Skill",
                               "fontFamily": "$font-sans",
@@ -4351,7 +4353,7 @@
                             {
                               "type": "text",
                               "id": "Qe2xT",
-                              "name": "llm-wiki description",
+                              "name": "Tador description",
                               "fill": "$ink-secondary",
                               "textGrowth": "fixed-width",
                               "width": "fill_container",
@@ -4519,7 +4521,7 @@
                   "fill": "$ink-secondary",
                   "textGrowth": "fixed-width",
                   "width": "fill_container",
-                  "content": "Both paths reach the same plain files on disk. llm-wiki is not a service that acts on its own.",
+                  "content": "Both paths reach the same plain files on disk. Tador is not a service that acts on its own.",
                   "lineHeight": 1.5,
                   "fontFamily": "$font-sans",
                   "fontSize": 16,
@@ -5605,7 +5607,7 @@
               "id": "VY0ma",
               "name": "Subtitle",
               "fill": "$ink-secondary",
-              "content": "llm-wiki connects a natural-language workflow to a local Markdown notebook you still own and inspect.",
+              "content": "Tador connects a natural-language workflow to a local Markdown notebook you still own and inspect.",
               "fontFamily": "$font-sans",
               "fontSize": 15,
               "fontWeight": "normal"
@@ -5699,7 +5701,8 @@
                   "fill": "$accent",
                   "content": "⇄",
                   "fontFamily": "$font-sans",
-                  "fontSize": 38
+                  "fontSize": 38,
+                  "fontWeight": "normal"
                 }
               ]
             },
@@ -5908,14 +5911,15 @@
                   "fill": "$accent",
                   "content": "⇄",
                   "fontFamily": "$font-sans",
-                  "fontSize": 35
+                  "fontSize": 35,
+                  "fontWeight": "normal"
                 }
               ]
             },
             {
               "type": "frame",
               "id": "G401o",
-              "name": "llm-wiki notebook",
+              "name": "Tador notebook",
               "width": 250,
               "height": 292,
               "fill": "#F8F5EE",
@@ -5931,7 +5935,7 @@
                   "id": "cu6G1",
                   "name": "Notebook label",
                   "fill": "#76552C",
-                  "content": "LLM-WIKI",
+                  "content": "TADOR",
                   "fontFamily": "$font-mono",
                   "fontSize": 12,
                   "fontWeight": "700",

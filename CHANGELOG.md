@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- A Rust `llm-wiki` CLI with UUIDv7-managed Markdown notes, direct search,
+- A Rust `tador` CLI with UUIDv7-managed Markdown notes, direct search,
   note display, ID-based link traversal, notebook diagnostics, stable JSON
   output, and an Urushi full-screen browser.
 - No-init notebook creation and fresh per-command catalog scans that reflect
@@ -17,6 +17,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The product, CLI, crate, Agent Skills, environment variables, and XDG paths
+  are now named Tador. The rename intentionally provides no compatibility or
+  product migration layer for the former name.
 - The next-generation command surface and human UI no longer depend on `zk`,
   `jq`, or `fzf`; existing Agent Skills remain on the 0.1 workflow until their
   separate migration slice.
@@ -37,5 +40,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   definitions.
 - Deterministic skill validation and verb regression tests for macOS and Linux.
 
-[Unreleased]: https://github.com/choplin/llm-wiki/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/choplin/llm-wiki/releases/tag/v0.1.0
+[Unreleased]: https://github.com/choplin/tador/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/choplin/tador/releases/tag/v0.1.0

@@ -1,7 +1,0 @@
-{
-  "interface": {
-    "display_name": "llm-wiki Distill",
-    "short_description": "Consolidate, refresh, split, or archive llm-wiki notes",
-    "default_prompt": "Use $llm-wiki-distill to distill the relevant part of the wiki."
-  }
-}

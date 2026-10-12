@@ -20,10 +20,10 @@ Set CursorBlink false
 
 Hide
 Type "cd ../.." Enter
-Type "bash docs/media/source/setup-showcase-fixture.sh /private/tmp/llm-wiki-showcase-capture . && echo READY" Enter
+Type "bash docs/media/source/setup-showcase-fixture.sh /private/tmp/tador-showcase-capture . && echo READY" Enter
 Wait+Screen /READY/
-Type "cd /private/tmp/llm-wiki-showcase-capture/worktree/llm-wiki-demo" Enter
-Type "export XDG_DATA_HOME=/private/tmp/llm-wiki-showcase-capture/data XDG_CONFIG_HOME=/private/tmp/llm-wiki-showcase-capture/config" Enter
+Type "cd /private/tmp/tador-showcase-capture/worktree/tador-demo" Enter
+Type "export XDG_DATA_HOME=/private/tmp/tador-showcase-capture/data XDG_CONFIG_HOME=/private/tmp/tador-showcase-capture/config" Enter
 Type "export PAGER=cat" Enter
 Type "export PS1=$(tput setaf 6)'❯ '$(tput sgr0)" Enter
 Type "export PROMPT_COMMAND=echo" Enter

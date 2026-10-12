@@ -1,7 +1,0 @@
-{
-  "interface": {
-    "display_name": "llm-wiki Retrieve",
-    "short_description": "Find and expand relevant llm-wiki notes on demand",
-    "default_prompt": "Use $llm-wiki-retrieve to find what the wiki knows about this topic."
-  }
-}

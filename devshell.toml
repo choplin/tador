@@ -1,4 +1,4 @@
 [devshell]
-name = "llm-wiki"
+name = "tador"
 
 packages = ["bats", "cargo", "clippy", "lefthook", "rustc", "rustfmt"]

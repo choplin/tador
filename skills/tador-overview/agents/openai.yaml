@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "Tador Overview",
+    "short_description": "Synthesize a topic from Tador's linked notes",
+    "default_prompt": "Use $tador-overview to synthesize this topic from the wiki."
+  }
+}

@@ -10,22 +10,22 @@ use uuid::Uuid;
 use std::os::unix::fs::PermissionsExt;
 
 fn invoke(root: &Path, arguments: &[&str]) -> Output {
-    Command::new(assert_cmd::cargo::cargo_bin!("llm-wiki"))
+    Command::new(assert_cmd::cargo::cargo_bin!("tador"))
         .arg("--notebook")
         .arg(root)
         .arg("--json")
         .args(arguments)
         .output()
-        .expect("run llm-wiki")
+        .expect("run tador")
 }
 
 fn invoke_human(root: &Path, arguments: &[&str]) -> Output {
-    Command::new(assert_cmd::cargo::cargo_bin!("llm-wiki"))
+    Command::new(assert_cmd::cargo::cargo_bin!("tador"))
         .arg("--notebook")
         .arg(root)
         .args(arguments)
         .output()
-        .expect("run llm-wiki")
+        .expect("run tador")
 }
 
 fn successful_json(root: &Path, arguments: &[&str]) -> Value {

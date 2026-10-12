@@ -69,7 +69,7 @@ impl Catalog {
                 Ok(ParsedMarkdown::Unmanaged(note)) => {
                     catalog.diagnostics.push(Diagnostic::info(
                         "unmanaged-note",
-                        "Markdown file has no llm-wiki ID; it is read-only until adopted",
+                        "Markdown file has no tador ID; it is read-only until adopted",
                         Some(relative),
                     ));
                     catalog.unmanaged.push(note);
